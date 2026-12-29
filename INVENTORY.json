@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:26:48+08:00",
+  "generated_at": "2026-12-29T22:03:14+08:00",
   "owner": {
     "name": "YangZiyou",
     "github": "supdeme"
@@ -20,7 +20,10 @@
       "openai-api-curated": 4
     },
     "global_standalone_skills": 2,
-    "automatic_codex_system_skills": 7
+    "automatic_codex_system_skills": 7,
+    "plugin_embedded_skills": 28,
+    "tool_only_plugins": 5,
+    "installed_skills_total": 37
   },
   "managed_plugins": [
     {
@@ -386,6 +389,31 @@
     {
       "item": "HyperFrames",
       "result": "installed from openai-api-curated; Node and FFmpeg dependencies installed; CLI 0.10.81 verified"
+    },
+    {
+      "item": "Skills inventory",
+      "result": "expanded to 37 installed SKILL.md entries across managed plugins, standalone global skills, and automatic system skills; documented 57 additional GitHub library skills"
+    }
+  ],
+  "skill_index": "docs/skills.md",
+  "github_skill_libraries": [
+    {
+      "repository": "supdeme/github-fork-autosync",
+      "origin": "own",
+      "skill_count": 1,
+      "installed_locally": false
+    },
+    {
+      "repository": "supdeme/emilkowalski-skills",
+      "origin": "fork",
+      "skill_count": 17,
+      "installed_locally": false
+    },
+    {
+      "repository": "supdeme/mattpocock-skills",
+      "origin": "fork",
+      "skill_count": 39,
+      "installed_locally": false
     }
   ]
 }

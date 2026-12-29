@@ -5,9 +5,12 @@
 - 快照日期：2026-12-29（Asia/Shanghai）
 - 环境：macOS 27.2 / arm64 / Codex CLI `0.180.0-alpha.5.1`
 - 插件管理器：**15 个已安装且启用**，全部由 Codex 自带 `codex plugin list` 核对
+- 插件内嵌 Skills：**28 个 SKILL.md**（分布在 10 个插件中；另 5 个插件只提供工具能力）
 - 独立全局 Skills：**2 个**，位于 `~/.agents/skills`
 - Codex 自动系统 Skills：**7 个**，位于 `~/.codex/skills/.system`
+- **本机可用 Skills 合计：37 个**
 - 机器可读清单：[`INVENTORY.json`](INVENTORY.json)
+- 按单个 Skill 的完整索引：[`docs/skills.md`](docs/skills.md)
 - 延伸阅读：[Superpowers 详细介绍](docs/superpowers.md)
 
 > 这里的“插件”指 Codex 插件管理器管理的插件；独立 Skills 和自动系统 Skills 单独列出，因此不会把同一个能力重复计数。仓库只记录名称、版本、来源和用途，不包含登录令牌、Cookie、API Key 或完整私人配置。
