@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T17:26:48+08:00",
+  "owner": {
+    "name": "YangZiyou",
+    "github": "supdeme"
+  },
+  "scope": "Codex plugins and skills installed for this macOS user on this machine",
+  "environment": {
+    "os": "macOS 27.2",
+    "architecture": "arm64",
+    "codex_cli": "0.180.0-alpha.5.1",
+    "codex_cli_source": "ChatGPT.app bundled CLI"
+  },
+  "summary": {
+    "managed_plugins_installed_and_enabled": 15,
+    "managed_plugins_by_marketplace": {
+      "openai-primary-runtime": 5,
+      "openai-bundled": 6,
+      "openai-api-curated": 4
+    },
+    "global_standalone_skills": 2,
+    "automatic_codex_system_skills": 7
+  },
+  "managed_plugins": [
+    {
+      "id": "documents@openai-primary-runtime",
+      "name": "documents",
+      "marketplace": "openai-primary-runtime",
+      "version": "26.1221.11919",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "办公与文档",
+      "summary": "读取、创建、编辑和审阅 Word .docx；保留模板与样式，支持真实批注、修订、引用，并在交付前渲染检查页面。",
+      "installed_skills": [
+        "documents"
+      ],
+      "installed_during_this_setup": false,
+      "license": "MIT",
+      "repository": "https://github.com/openai/openai"
+    },
+    {
+      "id": "pdf@openai-primary-runtime",
+      "name": "pdf",
+      "marketplace": "openai-primary-runtime",
+      "version": "26.1221.11919",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "办公与文档",
+      "summary": "读取、创建、渲染、检查和验证 PDF；覆盖文字提取、版式检查与可填表 AcroForm 表单。",
+      "installed_skills": [
+        "pdf"
+      ],
+      "installed_during_this_setup": false,
+      "license": "MIT",
+      "repository": "https://github.com/openai/openai"
+    },
+    {
+      "id": "spreadsheets@openai-primary-runtime",
+      "name": "spreadsheets",
+      "marketplace": "openai-primary-runtime",
+      "version": "26.1221.11919",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "办公与文档",
+      "summary": "创建、修改、分析、可视化和导出电子表格；覆盖 .xlsx/.xls/.csv/.tsv，以及连接的 Google Sheets、Space Sheets 和 Excel 工作流。",
+      "installed_skills": [
+        "Spreadsheets",
+        "excel-live-control"
+      ],
+      "installed_during_this_setup": false,
+      "license": "MIT",
+      "repository": "https://github.com/openai/openai"
+    },
+    {
+      "id": "presentations@openai-primary-runtime",
+      "name": "presentations",
+      "marketplace": "openai-primary-runtime",
+      "version": "26.1221.11919",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "办公与文档",
+      "summary": "创建、编辑和验证演示文稿；支持 Spaces、PowerPoint/PPTX 与 Google Slides 的模板、幻灯片、图表、表格和演讲备注。",
+      "installed_skills": [
+        "Presentations"
+      ],
+      "installed_during_this_setup": false,
+      "license": "MIT",
+      "repository": "https://github.com/openai/openai"
+    },
+    {
+      "id": "template-creator@openai-primary-runtime",
+      "name": "template-creator",
+      "marketplace": "openai-primary-runtime",
+      "version": "26.1221.11919",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "办公与文档",
+      "summary": "从文件、Google Docs/Slides/Sheets、图像、邮件、Slack 消息或 Site 项目等来源创建和更新个人模板。",
+      "installed_skills": [
+        "template-creator"
+      ],
+      "installed_during_this_setup": false,
+      "license": "Proprietary",
+      "repository": "https://github.com/openai/openai"
+    },
+    {
+      "id": "codex-app-tools@openai-bundled",
+      "name": "codex-app-tools",
+      "marketplace": "openai-bundled",
+      "version": "26.1218.102019",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "Codex 应用运行时",
+      "summary": "为 Codex 桌面应用提供内部工具接口的 MCP 服务。",
+      "installed_skills": [],
+      "installed_during_this_setup": false,
+      "license": "Proprietary"
+    },
+    {
+      "id": "browser@openai-bundled",
+      "name": "browser",
+      "marketplace": "openai-bundled",
+      "version": "26.1218.102019",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "浏览器",
+      "summary": "Codex 内置浏览器能力：打开、检查、导航、测试、点击、输入和截图本地网页、localhost、file:// 页面及当前应用内浏览器标签页。",
+      "installed_skills": [],
+      "installed_during_this_setup": false,
+      "license": "Proprietary"
+    },
+    {
+      "id": "unified-computer-use@openai-bundled",
+      "name": "unified-computer-use",
+      "marketplace": "openai-bundled",
+      "version": "26.1218.102019",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "桌面与浏览器控制",
+      "summary": "Codex 应用管理的统一自动化运行时；当前会话通过 mcp__cua_repl 暴露浏览器与计算机操作接口。",
+      "installed_skills": [],
+      "installed_during_this_setup": false,
+      "license": "Proprietary"
+    },
+    {
+      "id": "computer-use@openai-bundled",
+      "name": "computer-use",
+      "marketplace": "openai-bundled",
+      "version": "1.0.1002638",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "桌面控制",
+      "summary": "Computer Use 桌面控制能力：查看屏幕、操作鼠标键盘和桌面应用；优先使用专用连接器、API 或 CLI，再按需使用桌面操作。",
+      "installed_skills": [],
+      "installed_during_this_setup": false,
+      "license": "Proprietary"
+    },
+    {
+      "id": "plan@openai-bundled",
+      "name": "plan",
+      "marketplace": "openai-bundled",
+      "version": "0.45.2",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "规划",
+      "summary": "将 /plan 升级为 @Plan，在动手实现前先形成结构化计划。",
+      "installed_skills": [
+        "plan"
+      ],
+      "installed_during_this_setup": false
+    },
+    {
+      "id": "visualize@openai-bundled",
+      "name": "visualize",
+      "marketplace": "openai-bundled",
+      "version": "1.1.1",
+      "status": "installed, enabled",
+      "origin": "OpenAI",
+      "category": "可视化",
+      "summary": "在对话中创建可视化与交互工具：图表、地图、模拟、交互式仪表板、3D 模型、UI 预览等。",
+      "installed_skills": [
+        "visualize"
+      ],
+      "installed_during_this_setup": false,
+      "license": "Proprietary"
+    },
+    {
+      "id": "superpowers@openai-api-curated",
+      "name": "superpowers",
+      "marketplace": "openai-api-curated",
+      "version": "6.3.0",
+      "status": "installed, enabled",
+      "origin": "Jesse Vincent / Prime Radiant（OpenAI 官方精选目录收录）",
+      "category": "软件工程工作流",
+      "summary": "完整软件开发方法论：需求澄清、实施计划、Git worktree、子 Agent 执行、TDD、系统排错、代码审查与交付验证。",
+      "installed_skills": [
+        "using-superpowers",
+        "brainstorming",
+        "writing-plans",
+        "executing-plans",
+        "using-git-worktrees",
+        "subagent-driven-development",
+        "test-driven-development",
+        "systematic-debugging",
+        "requesting-code-review",
+        "receiving-code-review",
+        "verification-before-completion",
+        "finishing-a-development-branch",
+        "dispatching-parallel-agents",
+        "writing-skills"
+      ],
+      "installed_during_this_setup": true,
+      "license": "MIT",
+      "repository": "https://github.com/obra/superpowers",
+      "upstream_version": "7.1.0",
+      "upstream_released": "2026-12-11",
+      "note": "此环境安装的是 OpenAI 官方精选目录打包的 6.3.0；上游 GitHub 当时已发布 7.1.0。"
+    },
+    {
+      "id": "coderabbit@openai-api-curated",
+      "name": "coderabbit",
+      "marketplace": "openai-api-curated",
+      "version": "e9ae26d8",
+      "status": "installed, enabled",
+      "origin": "CodeRabbit AI（OpenAI 官方精选目录收录）",
+      "category": "代码审查",
+      "summary": "由 CodeRabbit 驱动的 AI 代码审查，适合在提交或合并前检查缺陷、回归与安全问题。",
+      "installed_skills": [
+        "coderabbit-review"
+      ],
+      "installed_during_this_setup": false,
+      "package_version": "1.1.4",
+      "license": "MIT",
+      "repository": "https://github.com/coderabbitai/codex-plugin",
+      "homepage": "https://docs.coderabbit.ai/cli/overview"
+    },
+    {
+      "id": "hyperframes@openai-api-curated",
+      "name": "hyperframes",
+      "marketplace": "openai-api-curated",
+      "version": "0.1.2",
+      "status": "installed, enabled",
+      "origin": "HeyGen（OpenAI 官方精选目录收录）",
+      "category": "代码生成视频与动态图形",
+      "summary": "用 HTML/CSS/JS 与可定位动画制作视频；支持 GSAP、字幕、配音、音频响应视觉、网站转视频及确定性 MP4 渲染。",
+      "installed_skills": [
+        "hyperframes",
+        "website-to-hyperframes",
+        "hyperframes-cli",
+        "hyperframes-registry",
+        "gsap"
+      ],
+      "installed_during_this_setup": true,
+      "license": "Apache-2.0",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "homepage": "https://hyperframes.heygen.com",
+      "upstream_cli_version": "0.10.81",
+      "note": "0.1.2 是官方精选插件包版本；实际调用并经核验的 HyperFrames CLI 为 0.10.81。"
+    },
+    {
+      "id": "github@openai-api-curated",
+      "name": "github",
+      "marketplace": "openai-api-curated",
+      "version": "e9ae26d8",
+      "status": "installed, enabled",
+      "origin": "OpenAI（OpenAI 官方精选目录收录）",
+      "category": "代码托管与协作",
+      "summary": "通过 GitHub 连接器与 CLI 的混合工作流检查仓库、分拣 PR 与 issue、排查 CI，并发布改动。",
+      "installed_skills": [],
+      "installed_during_this_setup": false,
+      "package_version": "0.1.12",
+      "license": "MIT",
+      "repository": "https://github.com/openai/plugins",
+      "homepage": "https://github.com/"
+    }
+  ],
+  "global_standalone_skills": [
+    {
+      "name": "caveman",
+      "type": "skill-only",
+      "status": "installed",
+      "path": "~/.agents/skills/caveman",
+      "invocation": "$caveman (new Codex session)",
+      "source": "https://github.com/JuliusBrussee/caveman",
+      "source_commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+      "installed_with": "npx -y skills add JuliusBrussee/caveman -a codex -g --skill caveman -y",
+      "summary": "极简电报式回答：先给结论，去掉客套与铺垫；技术事实、代码、命令、路径、数字和报错保持准确。",
+      "scope_boundary": "只复制 caveman 单技能到全局 Skills；未安装 Caveman CLI、代理、二进制、hooks、MCP 或遥测组件。",
+      "security_audit": {
+        "Gen": "Safe",
+        "Socket": "0 alerts",
+        "Snyk": "Low"
+      },
+      "installed_during_this_setup": true
+    },
+    {
+      "name": "playwright-cli",
+      "type": "CLI + skill",
+      "status": "installed and smoke-tested",
+      "path": "~/.agents/skills/playwright-cli",
+      "invocation": "$playwright-cli",
+      "source": "https://github.com/microsoft/playwright-cli",
+      "cli_package": "@playwright/cli",
+      "cli_version": "0.1.27",
+      "cli_path": "/opt/homebrew/bin/playwright-cli",
+      "installed_with": [
+        "npm install -g @playwright/cli@latest",
+        "playwright-cli install --skills=agents --global",
+        "playwright-cli install-browser chromium"
+      ],
+      "runtime": {
+        "browser": "Google Chrome for Testing 160.0.8195.19 / Playwright Chromium v1259",
+        "cache": "~/Library/Caches/ms-playwright/chromium-1259",
+        "default_browser_config": "~/.playwright/cli.config.json",
+        "configured_browser_name": "chromium"
+      },
+      "summary": "面向编程 Agent 的 Playwright CLI：省上下文的浏览器自动化，支持页面快照、点击输入、表单、标签页、网络、存储、录制、截图和 PDF。",
+      "verification": "Opened https://example.com, received structured snapshot r1 for Example Domain, and closed successfully.",
+      "installed_during_this_setup": true
+    }
+  ],
+  "automatic_codex_system_skills": {
+    "path": "~/.codex/skills/.system",
+    "counted_as_managed_plugins": false,
+    "skills": [
+      {
+        "name": "create-statusline",
+        "summary": "创建/定制 Codex 状态栏。"
+      },
+      {
+        "name": "imagegen",
+        "summary": "生成与编辑图像。"
+      },
+      {
+        "name": "match-settings-to-the-task",
+        "summary": "按任务匹配合适的设置。"
+      },
+      {
+        "name": "openai-docs",
+        "summary": "查询 OpenAI 官方资料。"
+      },
+      {
+        "name": "review-agent",
+        "summary": "代码审查辅助。"
+      },
+      {
+        "name": "skill-creator",
+        "summary": "创建、组织和验证新的 Skills。"
+      },
+      {
+        "name": "skill-installer",
+        "summary": "发现并安装 Skills。"
+      }
+    ]
+  },
+  "supporting_toolchain": {
+    "node": "v26.15.1",
+    "node_path": "/opt/homebrew/bin/node",
+    "npm": "11.21.3",
+    "ffmpeg": "9.1",
+    "ffmpeg_path": "/opt/homebrew/bin/ffmpeg",
+    "hyperframes_cli_verified": "0.10.81",
+    "installed_via_homebrew": [
+      "node 26.15.1_3",
+      "ffmpeg 9.1_1"
+    ]
+  },
+  "change_log": [
+    {
+      "item": "Computer Use",
+      "result": "already installed and enabled; verified existing official bundled plugins and Computer Use runtime, no reinstall needed"
+    },
+    {
+      "item": "Caveman",
+      "result": "installed only the caveman skill; full runtime intentionally omitted"
+    },
+    {
+      "item": "Playwright",
+      "result": "installed CLI 0.1.27, global Codex skill, Node/npm, Chromium browser; smoke-tested"
+    },
+    {
+      "item": "Superpowers",
+      "result": "installed from openai-api-curated; 14 bundled skills available"
+    },
+    {
+      "item": "HyperFrames",
+      "result": "installed from openai-api-curated; Node and FFmpeg dependencies installed; CLI 0.10.81 verified"
+    }
+  ]
+}
