@@ -10,6 +10,7 @@
 - Codex 自动系统 Skills：**7 个**，位于 `~/.codex/skills/.system`
 - **本机可用 Skills 合计：37 个**
 - 机器可读清单：[`INVENTORY.json`](INVENTORY.json)
+- 给 AI 阅读的能力路由与学习速查表：[`AI_SKILLS.md`](AI_SKILLS.md)
 - 按单个 Skill 的完整索引：[`docs/skills.md`](docs/skills.md)
 - 延伸阅读：[Superpowers 详细介绍](docs/superpowers.md)
 

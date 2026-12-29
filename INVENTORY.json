@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:03:14+08:00",
+  "generated_at": "2026-12-29T22:51:43+08:00",
   "owner": {
     "name": "YangZiyou",
     "github": "supdeme"
@@ -415,5 +415,6 @@
       "skill_count": 39,
       "installed_locally": false
     }
-  ]
+  ],
+  "ai_skill_guide": "AI_SKILLS.md"
 }
